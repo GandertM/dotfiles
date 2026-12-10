@@ -37,6 +37,9 @@ export VISUAL="/usr/bin/codium"
 # Set my man pages
 export MAN_POSIXLY_CORRECT=1
 
+# Set config for ripgrep
+export RIPGREP_CONFIG_PATH="$HOME/.config/ripgrep/config"
+
 # ~~~~~~~~~~~~~~~~~~~~~~ History Configuration ~~~~~~~~~~~~~~~~~~~~~~~~~~
  
 HISTFILE="$ZDOTDIR/.zsh_history"
