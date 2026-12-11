@@ -1,0 +1,24 @@
+# Smart case sensitive: only capitalsensitive if caiptals are present in search patron
+--smart-case
+
+# Search hidden files, skip .git
+--hidden
+--glob=!.git/
+
+# Skip known noice
+--glob=!node_modules/
+--glob=!*.min.js
+--glob=!*.lock
+
+# Own directories
+--glob=!.crd/
+--glob=!virtmachs/
+
+# Shorten lines
+--max-columns=200
+--max-columns-preview
+
+# Own filestypes and colours
+--type-add=web:*.{html,css,js,ts}
+--colors=line:fg:yellow
+--colors=match:style:bold
